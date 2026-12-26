@@ -22,7 +22,7 @@ The free demo has one map and stops at 250 people.
 ## How it is made
 
 - JavaScript and [three.js](https://threejs.org/) for the 3D picture, packaged for Windows with Electron
-- Built with an AI coding assistant
+- Built with some help from an AI coding assistant
 
 The source code is not public, because the full game is sold. This repository is the game's home page.
 
